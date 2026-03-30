@@ -6,7 +6,9 @@ import type { AppResult } from '@shared/types/common';
 import { AssetRepository } from '../db/repositories/asset-repository';
 import { AssetService } from '../services/asset-service';
 
-export function registerAssetHandlers(db: Database.Database): void {
+type SqliteDatabase = InstanceType<typeof Database>;
+
+export function registerAssetHandlers(db: SqliteDatabase): void {
   const repository = new AssetRepository(db);
   const assetService = new AssetService(repository);
 

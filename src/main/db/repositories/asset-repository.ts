@@ -1,6 +1,8 @@
 import Database from 'better-sqlite3';
 import type { AssetUnit, AssetUnitDetail, AvailabilityQuery, CreateAssetUnitInput, CreateProductInput, Product, UpdateAssetUnitInput, UpdateProductInput } from '@shared/types/assets';
 
+type SqliteDatabase = InstanceType<typeof Database>;
+
 type ProductRow = {
   id: string;
   name: string;
@@ -44,7 +46,7 @@ export class AssetRepository {
   private readonly deleteProductStmt;
   private readonly deleteUnitStmt;
 
-  constructor(private readonly db: Database.Database) {
+  constructor(private readonly db: SqliteDatabase) {
     this.findAllProductsStmt = this.db.prepare('SELECT id, name, description, category, daily_rate, images FROM products ORDER BY name ASC');
     this.findProductByIdStmt = this.db.prepare('SELECT id, name, description, category, daily_rate, images FROM products WHERE id = ?');
     this.findUnitsByProductIdStmt = this.db.prepare('SELECT id, product_id, serial_number, status, purchase_date, location FROM asset_units WHERE product_id = ? ORDER BY serial_number ASC');
@@ -98,7 +100,7 @@ export class AssetRepository {
   }
 
   findAllProducts(): Product[] {
-    return this.findAllProductsStmt.all().map((row) => this.mapProductRow(row as ProductRow));
+    return this.findAllProductsStmt.all().map((row: ProductRow) => this.mapProductRow(row));
   }
 
   findProductById(id: string): Product | null {
@@ -107,7 +109,7 @@ export class AssetRepository {
   }
 
   findUnitsByProductId(productId: string): AssetUnit[] {
-    return this.findUnitsByProductIdStmt.all(productId).map((row) => this.mapUnitRow(row as UnitRow));
+    return this.findUnitsByProductIdStmt.all(productId).map((row: UnitRow) => this.mapUnitRow(row));
   }
 
   findUnitById(id: string): AssetUnitDetail | null {
@@ -116,7 +118,7 @@ export class AssetRepository {
   }
 
   findAvailableUnits(query: AvailabilityQuery): AssetUnit[] {
-    return this.findAvailableUnitsStmt.all(query.productId, query.endDate, query.startDate).map((row) => this.mapUnitRow(row as UnitRow));
+    return this.findAvailableUnitsStmt.all(query.productId, query.endDate, query.startDate).map((row: UnitRow) => this.mapUnitRow(row));
   }
 
   insertProduct(input: CreateProductInput): string {
