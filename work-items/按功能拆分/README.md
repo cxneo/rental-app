@@ -1,0 +1,142 @@
+# 按功能拆分工作项
+
+本目录将 `work-items/tasks.md` 的 T001~T118 拆成“按功能分组 + 任务子目录”的结构。
+每个任务目录包含 `spec.md`、`plan.md`、`task.md`，便于一次只完成一个小任务。
+
+## 使用方式
+- 进入某个 `Txxx-...` 目录，先读 `spec.md`，再按 `task.md` 执行
+- 严格执行 TDD：Red -> Green -> Refactor
+- 每完成一个任务单独提交：`<type>(task:Txxx): <short-summary>`
+
+## 功能分组
+- `work-items/按功能拆分/01-基础工程`（34 个任务）
+- `work-items/按功能拆分/02-资产管理`（7 个任务）
+- `work-items/按功能拆分/03-客户管理`（7 个任务）
+- `work-items/按功能拆分/04-订单主链路`（11 个任务）
+- `work-items/按功能拆分/05-归还与验收`（12 个任务）
+- `work-items/按功能拆分/06-维修管理`（7 个任务）
+- `work-items/按功能拆分/07-合同管理`（15 个任务）
+- `work-items/按功能拆分/08-看板与报表`（5 个任务）
+- `work-items/按功能拆分/09-设置中心`（5 个任务）
+- `work-items/按功能拆分/10-同步审计与发布`（8 个任务）
+- `work-items/按功能拆分/11-应用装配与集成`（7 个任务）
+
+## T 编号到路径映射
+- `T001` -> `work-items/按功能拆分/01-基础工程/T001-package.json`
+- `T002` -> `work-items/按功能拆分/01-基础工程/T002-tsconfig.json、tsconfig.node.json、tsconfig.`
+- `T003` -> `work-items/按功能拆分/01-基础工程/T003-electron.vite.config.ts`
+- `T004` -> `work-items/按功能拆分/01-基础工程/T004-vitest.config.ts`
+- `T005` -> `work-items/按功能拆分/01-基础工程/T005-support-create-temp-db.ts`
+- `T006` -> `work-items/按功能拆分/01-基础工程/T006-support-render-with-router.tsx`
+- `T007` -> `work-items/按功能拆分/01-基础工程/T007-shared-types-common.ts`
+- `T008` -> `work-items/按功能拆分/01-基础工程/T008-shared-constants-statuses.ts`
+- `T009` -> `work-items/按功能拆分/01-基础工程/T009-shared-ipc-channels.ts`
+- `T010` -> `work-items/按功能拆分/01-基础工程/T010-shared-types-settings.ts`
+- `T011` -> `work-items/按功能拆分/01-基础工程/T011-main-bootstrap-create-window.spec.ts`
+- `T012` -> `work-items/按功能拆分/01-基础工程/T012-main-bootstrap-create-window.ts`
+- `T013` -> `work-items/按功能拆分/01-基础工程/T013-main-bootstrap-app-paths.ts`
+- `T014` -> `work-items/按功能拆分/01-基础工程/T014-main-logging-logger.ts`
+- `T015` -> `work-items/按功能拆分/01-基础工程/T015-main-db-sqlite.spec.ts`
+- `T016` -> `work-items/按功能拆分/01-基础工程/T016-main-db-sqlite.ts`
+- `T017` -> `work-items/按功能拆分/01-基础工程/T017-main-db-migrations-0001_base.sql`
+- `T018` -> `work-items/按功能拆分/01-基础工程/T018-main-db-run-migrations.spec.ts`
+- `T019` -> `work-items/按功能拆分/01-基础工程/T019-main-db-run-migrations.ts`
+- `T020` -> `work-items/按功能拆分/01-基础工程/T020-main-storage-preferences-store.ts`
+- `T021` -> `work-items/按功能拆分/01-基础工程/T021-preload-rental-api.spec.ts`
+- `T022` -> `work-items/按功能拆分/01-基础工程/T022-preload-api-rental-desktop-api.ts`
+- `T023` -> `work-items/按功能拆分/01-基础工程/T023-preload-index.ts 与 preload-global.d.ts`
+- `T024` -> `work-items/按功能拆分/01-基础工程/T024-tailwind.config.ts`
+- `T025` -> `work-items/按功能拆分/01-基础工程/T025-postcss.config.cjs`
+- `T026` -> `work-items/按功能拆分/01-基础工程/T026-renderer-styles-index.css`
+- `T027` -> `work-items/按功能拆分/01-基础工程/T027-renderer-i18n-index.ts`
+- `T028` -> `work-items/按功能拆分/01-基础工程/T028-renderer-i18n-locales-zh-CN.ts`
+- `T029` -> `work-items/按功能拆分/01-基础工程/T029-renderer-app-shell.spec.tsx`
+- `T030` -> `work-items/按功能拆分/01-基础工程/T030-renderer-app-router.tsx`
+- `T031` -> `work-items/按功能拆分/01-基础工程/T031-renderer-app-app-shell.tsx`
+- `T032` -> `work-items/按功能拆分/01-基础工程/T032-renderer-routes-dashboard-placeholder.tsx`
+- `T033` -> `work-items/按功能拆分/01-基础工程/T033-renderer-main.tsx`
+- `T034` -> `work-items/按功能拆分/01-基础工程/T034-main-index.ts`
+- `T035` -> `work-items/按功能拆分/02-资产管理/T035-shared-types-assets.ts`
+- `T036` -> `work-items/按功能拆分/03-客户管理/T036-shared-types-customers.ts`
+- `T037` -> `work-items/按功能拆分/04-订单主链路/T037-shared-types-orders.ts`
+- `T038` -> `work-items/按功能拆分/07-合同管理/T038-shared-types-contracts.ts`
+- `T039` -> `work-items/按功能拆分/02-资产管理/T039-main-assets-asset-service.spec.ts`
+- `T040` -> `work-items/按功能拆分/02-资产管理/T040-main-db-repositories-asset-repository.ts`
+- `T041` -> `work-items/按功能拆分/02-资产管理/T041-main-services-asset-service.ts`
+- `T042` -> `work-items/按功能拆分/02-资产管理/T042-main-ipc-assets-handlers.ts`
+- `T043` -> `work-items/按功能拆分/03-客户管理/T043-main-customers-customer-service.spec.ts`
+- `T044` -> `work-items/按功能拆分/03-客户管理/T044-main-db-repositories-customer-repository.t`
+- `T045` -> `work-items/按功能拆分/03-客户管理/T045-main-services-customer-service.ts`
+- `T046` -> `work-items/按功能拆分/03-客户管理/T046-main-ipc-customers-handlers.ts`
+- `T047` -> `work-items/按功能拆分/04-订单主链路/T047-main-orders-order-service.spec.ts`
+- `T048` -> `work-items/按功能拆分/04-订单主链路/T048-main-db-repositories-order-repository.ts`
+- `T049` -> `work-items/按功能拆分/04-订单主链路/T049-main-services-order-service.ts`
+- `T050` -> `work-items/按功能拆分/04-订单主链路/T050-main-ipc-orders-handlers.ts`
+- `T051` -> `work-items/按功能拆分/07-合同管理/T051-main-contracts-contract-service.generate.s`
+- `T052` -> `work-items/按功能拆分/07-合同管理/T052-main-db-repositories-contract-repository.t`
+- `T053` -> `work-items/按功能拆分/07-合同管理/T053-main-services-contract-service.ts`
+- `T054` -> `work-items/按功能拆分/07-合同管理/T054-main-ipc-contracts-handlers.ts`
+- `T055` -> `work-items/按功能拆分/04-订单主链路/T055-preload-core-api.integration.spec.ts`
+- `T056` -> `work-items/按功能拆分/04-订单主链路/T056-preload-api-rental-desktop-api.ts`
+- `T057` -> `work-items/按功能拆分/02-资产管理/T057-renderer-assets-asset-list-page.spec.tsx`
+- `T058` -> `work-items/按功能拆分/02-资产管理/T058-renderer-features-assets-asset-list-page.t`
+- `T059` -> `work-items/按功能拆分/03-客户管理/T059-renderer-customers-customer-search-dialog.`
+- `T060` -> `work-items/按功能拆分/03-客户管理/T060-renderer-features-customers-customer-searc`
+- `T061` -> `work-items/按功能拆分/04-订单主链路/T061-renderer-orders-order-create-page.spec.tsx`
+- `T062` -> `work-items/按功能拆分/04-订单主链路/T062-renderer-features-orders-order-create-page`
+- `T063` -> `work-items/按功能拆分/04-订单主链路/T063-renderer-orders-order-detail-page.spec.tsx`
+- `T064` -> `work-items/按功能拆分/04-订单主链路/T064-renderer-features-orders-order-detail-page`
+- `T065` -> `work-items/按功能拆分/07-合同管理/T065-renderer-contracts-contract-draft-page.spe`
+- `T066` -> `work-items/按功能拆分/07-合同管理/T066-renderer-features-contracts-contract-draft`
+- `T067` -> `work-items/按功能拆分/05-归还与验收/T067-shared-types-inspections.ts`
+- `T068` -> `work-items/按功能拆分/06-维修管理/T068-shared-types-maintenance.ts`
+- `T069` -> `work-items/按功能拆分/05-归还与验收/T069-main-orders-submit-return.spec.ts`
+- `T070` -> `work-items/按功能拆分/05-归还与验收/T070-main-inspection-inspection-service.spec.ts`
+- `T071` -> `work-items/按功能拆分/05-归还与验收/T071-main-db-repositories-inspection-repository`
+- `T072` -> `work-items/按功能拆分/05-归还与验收/T072-main-services-inspection-service.ts`
+- `T073` -> `work-items/按功能拆分/05-归还与验收/T073-main-services-order-service.ts`
+- `T074` -> `work-items/按功能拆分/05-归还与验收/T074-main-ipc-orders-handlers.ts`
+- `T075` -> `work-items/按功能拆分/05-归还与验收/T075-main-storage-image-store.spec.ts`
+- `T076` -> `work-items/按功能拆分/05-归还与验收/T076-main-storage-image-store.ts`
+- `T077` -> `work-items/按功能拆分/05-归还与验收/T077-main-services-inspection-service.ts`
+- `T078` -> `work-items/按功能拆分/06-维修管理/T078-main-maintenance-maintenance-service.spec.`
+- `T079` -> `work-items/按功能拆分/06-维修管理/T079-main-db-repositories-maintenance-repositor`
+- `T080` -> `work-items/按功能拆分/06-维修管理/T080-main-services-maintenance-service.ts`
+- `T081` -> `work-items/按功能拆分/06-维修管理/T081-main-ipc-maintenance-handlers.ts`
+- `T082` -> `work-items/按功能拆分/07-合同管理/T082-main-contracts-contract-service.save-draft`
+- `T083` -> `work-items/按功能拆分/07-合同管理/T083-main-contracts-contract-service.export-pdf`
+- `T084` -> `work-items/按功能拆分/07-合同管理/T084-main-db-repositories-contract-repository.t`
+- `T085` -> `work-items/按功能拆分/07-合同管理/T085-main-services-contract-service.ts`
+- `T086` -> `work-items/按功能拆分/07-合同管理/T086-main-services-contract-export-service.ts`
+- `T087` -> `work-items/按功能拆分/07-合同管理/T087-main-ipc-contracts-handlers.ts`
+- `T088` -> `work-items/按功能拆分/05-归还与验收/T088-renderer-orders-return-inspection-panel.sp`
+- `T089` -> `work-items/按功能拆分/05-归还与验收/T089-renderer-features-orders-return-inspection`
+- `T090` -> `work-items/按功能拆分/06-维修管理/T090-renderer-maintenance-maintenance-page.spec`
+- `T091` -> `work-items/按功能拆分/06-维修管理/T091-renderer-features-maintenance-maintenance-`
+- `T092` -> `work-items/按功能拆分/07-合同管理/T092-renderer-contracts-contract-editor.spec.ts`
+- `T093` -> `work-items/按功能拆分/07-合同管理/T093-renderer-features-contracts-contract-draft`
+- `T094` -> `work-items/按功能拆分/10-同步审计与发布/T094-main-audit-log-audit-log-service.spec.ts`
+- `T095` -> `work-items/按功能拆分/10-同步审计与发布/T095-main-db-repositories-audit-log-repository.`
+- `T096` -> `work-items/按功能拆分/10-同步审计与发布/T096-main-services-audit-log-service.ts`
+- `T097` -> `work-items/按功能拆分/08-看板与报表/T097-main-reports-report-service.spec.ts`
+- `T098` -> `work-items/按功能拆分/08-看板与报表/T098-main-services-report-service.ts`
+- `T099` -> `work-items/按功能拆分/08-看板与报表/T099-main-ipc-dashboard-handlers.ts`
+- `T100` -> `work-items/按功能拆分/09-设置中心/T100-main-settings-settings-service.spec.ts`
+- `T101` -> `work-items/按功能拆分/09-设置中心/T101-main-services-settings-service.ts`
+- `T102` -> `work-items/按功能拆分/09-设置中心/T102-main-ipc-settings-handlers.ts`
+- `T103` -> `work-items/按功能拆分/10-同步审计与发布/T103-main-sync-sync-queue.spec.ts`
+- `T104` -> `work-items/按功能拆分/10-同步审计与发布/T104-main-sync-sync-queue.ts`
+- `T105` -> `work-items/按功能拆分/10-同步审计与发布/T105-main-services-sync-service.ts`
+- `T106` -> `work-items/按功能拆分/08-看板与报表/T106-renderer-dashboard-dashboard-page.spec.tsx`
+- `T107` -> `work-items/按功能拆分/08-看板与报表/T107-renderer-features-dashboard-dashboard-page`
+- `T108` -> `work-items/按功能拆分/09-设置中心/T108-renderer-settings-settings-page.spec.tsx`
+- `T109` -> `work-items/按功能拆分/09-设置中心/T109-renderer-features-settings-settings-page.t`
+- `T110` -> `work-items/按功能拆分/11-应用装配与集成/T110-integration-ipc-bridge-smoke.spec.ts`
+- `T111` -> `work-items/按功能拆分/11-应用装配与集成/T111-main-ipc-register-handlers.ts`
+- `T112` -> `work-items/按功能拆分/11-应用装配与集成/T112-renderer-app-shell-routing.spec.tsx`
+- `T113` -> `work-items/按功能拆分/11-应用装配与集成/T113-renderer-app-router.tsx`
+- `T114` -> `work-items/按功能拆分/11-应用装配与集成/T114-renderer-app-app-shell.tsx`
+- `T115` -> `work-items/按功能拆分/11-应用装配与集成/T115-integration-app-start.spec.ts`
+- `T116` -> `work-items/按功能拆分/11-应用装配与集成/T116-main-index.ts`
+- `T117` -> `work-items/按功能拆分/10-同步审计与发布/T117-scripts-verify-release.mjs`
+- `T118` -> `work-items/按功能拆分/10-同步审计与发布/T118-package.json`
