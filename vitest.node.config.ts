@@ -29,7 +29,7 @@ export default defineConfig({
       '@preload': resolve('src/preload'),
       '@shared': resolve('src/shared'),
       '@tests': resolve('tests'),
-      'better-sqlite3': resolve('src/main/db/shims/better-sqlite3.js')
+      'better-sqlite3': resolve('src/main/db/shims/better-sqlite3.cjs')
     }
   }
 });

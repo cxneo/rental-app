@@ -21,7 +21,7 @@ export default defineConfig({
         '@': resolve('src'),
         '@main': resolve('src/main'),
         '@shared': resolve('src/shared'),
-        'better-sqlite3': resolve('src/main/db/shims/better-sqlite3.js')
+        'better-sqlite3': resolve('src/main/db/shims/better-sqlite3.cjs')
       }
     }
   },
